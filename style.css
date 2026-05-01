@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+}
+
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 15px 40px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: gray;
+  font-size: 14px;
+}
+
+
+.username {
+  background: #e6f0ff;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+
+.menu-btn {
+  display: none;
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+}
+
+
+.menu {
+  position: fixed;
+  top: 0;
+  right: -250px; 
+  width: 250px;
+  height: 100vh;
+  background: black;
+  padding-top: 80px;
+  transition: 0.3s;
+}
+
+
+.menu a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  font-size: 16px;
+}
+
+
+.menu-btn:focus .menu {
+  right: 0;
+}
+
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  min-height: 85vh;
+}
+
+.left {
+  width: 50%;
+}
+
+.left h1 {
+  font-size: 36px;
+  color: #333;
+}
+
+.left h2 {
+  color: #1e90ff;
+}
+
+.left p {
+  color: gray;
+  font-size: 14px;
+  width: 80%;
+}
+
+.btn {
+  display: inline-block;
+  background: #1e90ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.5s ease;
+  
+}
+.btn:hover {
+  padding: 30px 45px;
+  transform: translateY(4px) rotate(-5deg);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.25);
+}
+
+.right {
+  width: 50%;
+  text-align: center;
+}
+
+.right img {
+  width: 70%;
+}
+
+
+@media (max-width: 750px) {
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+
+  .left p {
+    width: 100%;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
